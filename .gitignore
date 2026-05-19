@@ -1,0 +1,6 @@
+node_modules/
+cypress/screenshots/
+cypress/videos/
+*.log
+SUBMISSION_READY/
+SUBMISSION_READY.zip
